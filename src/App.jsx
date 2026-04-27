@@ -1,4 +1,4 @@
-﻿import { Suspense, lazy, useEffect, useMemo, useState } from "react";
+import { Suspense, lazy, useEffect, useMemo, useState } from "react";
 import { Header } from "./components/Header";
 import { CategoryNav } from "./components/CategoryNav";
 import { MenuSection } from "./components/MenuSection";
@@ -58,15 +58,7 @@ function getInitialTheme() {
 }
 
 function getInitialLanguage() {
-  if (typeof window === "undefined") {
-    return "en";
-  }
-
-  try {
-    return window.localStorage.getItem("hazmah-language") || "en";
-  } catch {
-    return "en";
-  }
+  return "ar";
 }
 
 export default function App() {
@@ -95,14 +87,6 @@ export default function App() {
       // Ignore storage issues in restricted webviews.
     }
   }, [theme, language]);
-
-  useEffect(() => {
-    try {
-      window.localStorage.setItem("hazmah-language", language);
-    } catch {
-      // Ignore storage issues in restricted webviews.
-    }
-  }, [language]);
 
   useEffect(() => {
     if (!toast) {
@@ -593,6 +577,9 @@ export default function App() {
     </div>
   );
 }
+
+
+
 
 
 
