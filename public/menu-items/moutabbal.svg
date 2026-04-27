@@ -1,0 +1,18 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#F6F0E7"/>
+  <rect x="90" y="70" width="1020" height="760" rx="34" fill="#ECE4D8"/>
+  <circle cx="600" cy="446" r="252" fill="#B26C39"/>
+  <circle cx="600" cy="446" r="214" fill="#8C4E2F"/>
+  <circle cx="600" cy="446" r="188" fill="#E7DFD3"/>
+  <path d="M434 432C434 340.321 508.321 266 600 266C691.679 266 766 340.321 766 432V446H434V432Z" fill="#D7CAB7"/>
+  <circle cx="600" cy="446" r="156" fill="#D8C09E"/>
+  <path d="M486 430C486 366.667 537.667 315 601 315C664.333 315 716 366.667 716 430V444H486V430Z" fill="#E8D8BF"/>
+  <path d="M502 468C502 414.428 545.428 371 599 371C652.572 371 696 414.428 696 468V483H502V468Z" fill="#F2E5D0"/>
+  <path d="M504 498C504 518.78 487.796 536.275 467.043 537.855C387.555 543.908 327 610.286 327 691V720H277V691C277 584.559 357.375 495.003 462.714 487.246L504 484.206V498Z" fill="#7F4F2E"/>
+  <path d="M887 654C887 618.101 916.101 589 952 589H978C1013.9 589 1043 618.101 1043 654V680H887V654Z" fill="#F2D168"/>
+  <rect x="910" y="566" width="108" height="32" rx="16" fill="#E0A73C"/>
+  <circle cx="582" cy="430" r="18" fill="#C1372A"/>
+  <circle cx="626" cy="454" r="14" fill="#C1372A"/>
+  <circle cx="651" cy="415" r="12" fill="#C1372A"/>
+  <path d="M548 365C580 350 624 350 656 365" stroke="#EFE8D7" stroke-width="16" stroke-linecap="round"/>
+</svg>

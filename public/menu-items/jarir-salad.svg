@@ -1,0 +1,22 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F5EFE4"/>
+  <ellipse cx="400" cy="330" rx="210" ry="78" fill="#D8C1A3"/>
+  <ellipse cx="400" cy="312" rx="198" ry="70" fill="#F7F2EA"/>
+  <ellipse cx="400" cy="298" rx="164" ry="48" fill="#7AAF5D"/>
+  <circle cx="334" cy="286" r="34" fill="#8DCB68"/>
+  <circle cx="390" cy="278" r="36" fill="#6FB552"/>
+  <circle cx="446" cy="286" r="34" fill="#8ACF61"/>
+  <circle cx="486" cy="304" r="29" fill="#75BB57"/>
+  <circle cx="306" cy="311" r="27" fill="#6AAD4B"/>
+  <circle cx="360" cy="321" r="31" fill="#7FC55C"/>
+  <circle cx="430" cy="324" r="28" fill="#6EB24E"/>
+  <circle cx="474" cy="270" r="18" fill="#E33D35"/>
+  <circle cx="514" cy="292" r="16" fill="#D92E2E"/>
+  <circle cx="354" cy="263" r="15" fill="#E3483B"/>
+  <circle cx="292" cy="291" r="14" fill="#D22B2B"/>
+  <circle cx="416" cy="265" r="15" fill="#F7D36A"/>
+  <circle cx="454" cy="338" r="12" fill="#F0C95B"/>
+  <circle cx="334" cy="340" r="11" fill="#F6D872"/>
+  <path d="M260 224C320 194 498 193 546 231" stroke="#DCC48D" stroke-width="14" stroke-linecap="round" opacity="0.8"/>
+  <text x="400" y="520" text-anchor="middle" fill="#5D432C" font-family="Tajawal, Arial, sans-serif" font-size="44" font-weight="700">Jarir Salad</text>
+</svg>

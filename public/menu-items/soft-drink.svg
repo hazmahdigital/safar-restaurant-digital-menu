@@ -1,0 +1,12 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F5EEE3"/>
+  <rect x="330" y="120" width="140" height="310" rx="36" fill="#C62828"/>
+  <rect x="360" y="88" width="80" height="42" rx="12" fill="#D9D9D9"/>
+  <rect x="344" y="154" width="112" height="56" rx="18" fill="#F6D24B"/>
+  <circle cx="400" cy="290" r="54" fill="#F6D24B"/>
+  <path d="M386 276C394 266 410 266 418 276C426 286 426 302 418 312C410 322 394 322 386 312C378 302 378 286 386 276Z" fill="#C62828"/>
+  <circle cx="526" cy="212" r="11" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="546" cy="252" r="8" fill="#FFFFFF" opacity="0.75"/>
+  <circle cx="528" cy="288" r="13" fill="#FFFFFF" opacity="0.8"/>
+  <text x="400" y="520" text-anchor="middle" fill="#5D432C" font-family="Tajawal, Arial, sans-serif" font-size="44" font-weight="700">Soft Drinks</text>
+</svg>
