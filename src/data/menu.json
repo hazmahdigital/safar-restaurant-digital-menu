@@ -88,7 +88,7 @@
           "en": "Choose your bread: oven, saj, Iraqi samoon, Lebanese samoon, or whole wheat."
         }
       ],
-      "image": "/category-images/shawarma.jpg.tmp.jpg",
+      "image": "/category-images/shawarma.jpg",
       "items": [
         {
           "id": "shawarma-1",
@@ -100,7 +100,7 @@
             "ar": "",
             "en": ""
           },
-          "image": "/menu-items/shawarma-chicken.jpg.tmp.jpg",
+          "image": "/menu-items/shawarma-chicken.jpg",
           "variants": [
             {
               "id": "regular",
@@ -116,7 +116,8 @@
                 "ar": "جامبو شاورما دجاج",
                 "en": "Jumbo Chicken Shawarma"
               },
-              "price": 14
+              "price": 14,
+              "image": "/menu-items/shawarma-chicken-jumbo.jpg"
             }
           ]
         },
@@ -131,7 +132,7 @@
             "en": ""
           },
           "price": 20,
-          "image": "/menu-items/shawarma-arabic.jpg.tmp.jpg"
+          "image": "/menu-items/shawarma-chicken.jpg"
         },
         {
           "id": "shawarma-3",
@@ -222,7 +223,7 @@
             "en": "Creamy hummus served with a touch of olive oil."
           },
           "price": 8,
-          "image": "/menu-items/hummus.jpg.tmp.jpg"
+          "image": "/menu-items/hummus.jpg"
         },
         {
           "id": "app-5-bread",
@@ -235,7 +236,7 @@
             "en": "Fresh bread served alongside side dishes."
           },
           "price": 1,
-          "image": "/menu-items/bread.jpg.tmp.jpg"
+          "image": "/menu-items/bread.jpg"
         },
         {
           "id": "app-6-jarir-salad",
@@ -274,7 +275,7 @@
             "ar": "عصير برتقال طازج بعدة أحجام.",
             "en": "Fresh orange juice available in multiple sizes."
           },
-          "image": "/menu-items/orange-juice.jpg.tmp.jpg",
+          "image": "/menu-items/orange-juice.jpg",
           "variants": [
             {
               "id": "small",
@@ -334,7 +335,7 @@
             "ar": "عصير كوكتيل منعش بعدة أحجام.",
             "en": "Refreshing fruit cocktail juice available in multiple sizes."
           },
-          "image": "/menu-items/cocktail-juice.jpg.tmp.jpg",
+          "image": "/menu-items/cocktail-juice.jpg",
           "variants": [
             {
               "id": "small",
@@ -1635,6 +1636,19 @@
               "price": 26
             }
           ]
+        },
+        {
+          "id": "grill-mixed-grills",
+          "name": {
+            "ar": "???? ??????",
+            "en": "Mixed Grills"
+          },
+          "description": {
+            "ar": "",
+            "en": ""
+          },
+          "price": 25,
+          "image": "/menu-items/mixed-grills.jpg"
         }
       ]
     },
@@ -1811,58 +1825,6 @@
                 "en": "Cheese Chicken Burger"
               },
               "price": 13
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "mixed-grills",
-      "name": {
-        "ar": "مشكل مشويات",
-        "en": "Mixed Grills"
-      },
-      "description": {
-        "ar": "أطباق مشاوي متنوعة للمشاركة أو الوجبات الكبيرة.",
-        "en": "Mixed grill combinations built for sharing and bigger appetites."
-      },
-      "image": "/category-images/mixed-grills.jpg",
-      "items": [
-        {
-          "id": "mixedgrill-1",
-          "name": {
-            "ar": "مشكل مشويات",
-            "en": "Mixed Grills"
-          },
-          "description": {
-            "ar": "صنف واحد بمقاسات صغيرة ومتوسطة وكبيرة.",
-            "en": "A single mixed grills item available in small, medium, and large sizes."
-          },
-          "image": "/menu-items/mixed-grills.jpg",
-          "variants": [
-            {
-              "id": "small",
-              "name": {
-                "ar": "صغير",
-                "en": "Small"
-              },
-              "price": 28
-            },
-            {
-              "id": "medium",
-              "name": {
-                "ar": "وسط",
-                "en": "Medium"
-              },
-              "price": 74
-            },
-            {
-              "id": "large",
-              "name": {
-                "ar": "كبير",
-                "en": "Large"
-              },
-              "price": 126
             }
           ]
         }

@@ -10,6 +10,7 @@ export function MenuItemCard({ item, category, index, language, onAddToOrder }) 
     ? item.variants.find((variant) => variant.id === selectedVariantId) || item.variants[0]
     : null;
   const displayPrice = selectedVariant ? selectedVariant.price : item.price;
+  const displayImage = selectedVariant?.image || item.image || category.image;
 
   return (
     <article
@@ -18,7 +19,7 @@ export function MenuItemCard({ item, category, index, language, onAddToOrder }) 
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-stone-100 dark:bg-stone-800">
         <img
-          src={item.image || category.image}
+          src={displayImage}
           alt={item.name[language]}
           loading="lazy"
           decoding="async"
