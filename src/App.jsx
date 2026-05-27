@@ -265,6 +265,25 @@ export default function App() {
   }, [branding.whatsAppNumber, language, orderItems, orderTotal, restaurant.name.ar, restaurant.name.en]);
 
   function handleAddToOrder(item) {
+    const parentItemId = item.selectedVariant
+      ? item.id.replace(`-${item.selectedVariant.id}`, "")
+      : item.id;
+    const showParentWithSize = [
+      "app-1-fries",
+      "juice-1-orange",
+      "juice-2-cocktail",
+      "juice-3-pomegranate",
+    ].includes(parentItemId);
+    const cartItemName =
+      item.selectedVariant && showParentWithSize
+        ? {
+            ar: `${item.name.ar} - ${item.selectedVariant.name.ar}`,
+            en: `${item.name.en} - ${item.selectedVariant.name.en}`,
+          }
+        : item.selectedVariant
+          ? item.selectedVariant.name
+          : item.name;
+
     setOrderItems((current) => {
       const existingItem = current.find((entry) => entry.id === item.id);
 
@@ -278,7 +297,7 @@ export default function App() {
         ...current,
         {
           id: item.id,
-          name: item.selectedVariant ? item.selectedVariant.name : item.name,
+          name: cartItemName,
           image: item.selectedVariant?.image || item.image || item.categoryImage,
           price: item.selectedVariant ? item.selectedVariant.price : item.price,
           selectedVariant: null,
