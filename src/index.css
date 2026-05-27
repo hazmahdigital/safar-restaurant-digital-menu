@@ -287,7 +287,14 @@ html[dir="rtl"] .toast-stack {
 }
 
 .toast-success {
-  background: linear-gradient(135deg, var(--brand-success) 0%, #42ba78 100%);
+  background: linear-gradient(135deg, #2b2018 0%, #4a351f 100%);
+  border: 1px solid rgba(243, 195, 22, 0.42);
+  box-shadow: 0 18px 38px rgba(68, 44, 20, 0.24);
+}
+
+.dark .toast-success {
+  background: linear-gradient(135deg, #211813 0%, #342416 100%);
+  border-color: rgba(243, 195, 22, 0.36);
 }
 
 .preloader-screen {
