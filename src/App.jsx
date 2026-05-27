@@ -157,12 +157,28 @@ export default function App() {
           return category;
         }
 
-        const filteredItems = category.items.filter((item) => {
-          return (
+        const filteredItems = category.items
+          .map((item) => {
+            const itemMatches =
             item.name.ar.toLowerCase().includes(normalizedSearch) ||
-            item.name.en.toLowerCase().includes(normalizedSearch)
-          );
-        });
+            item.name.en.toLowerCase().includes(normalizedSearch);
+
+            if (itemMatches) {
+              return item;
+            }
+
+            const matchingVariants = Array.isArray(item.variants)
+              ? item.variants.filter((variant) => {
+                  return (
+                    variant.name.ar.toLowerCase().includes(normalizedSearch) ||
+                    variant.name.en.toLowerCase().includes(normalizedSearch)
+                  );
+                })
+              : [];
+
+            return matchingVariants.length ? { ...item, variants: matchingVariants } : null;
+          })
+          .filter(Boolean);
 
         return filteredItems.length ? { ...category, items: filteredItems } : null;
       })

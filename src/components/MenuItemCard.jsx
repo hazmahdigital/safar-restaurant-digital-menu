@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export function MenuItemCard({ item, category, index, language, onAddToOrder }) {
   const isArabic = language === "ar";
@@ -6,6 +6,11 @@ export function MenuItemCard({ item, category, index, language, onAddToOrder }) 
   const [selectedVariantId, setSelectedVariantId] = useState(
     hasVariants ? item.variants[0].id : "",
   );
+
+  useEffect(() => {
+    setSelectedVariantId(hasVariants ? item.variants[0].id : "");
+  }, [hasVariants, item.id, item.variants]);
+
   const selectedVariant = hasVariants
     ? item.variants.find((variant) => variant.id === selectedVariantId) || item.variants[0]
     : null;
