@@ -10,7 +10,7 @@ export function MenuItemCard({ item, category, index, language, onAddToOrder }) 
     ? item.variants.find((variant) => variant.id === selectedVariantId) || item.variants[0]
     : null;
   const displayPrice = selectedVariant ? selectedVariant.price : item.price;
-  const displayImage = selectedVariant?.image || item.image || category.image;
+  const displayImage = hasVariants ? selectedVariant?.image || "" : item.image || "";
 
   return (
     <article
@@ -18,13 +18,17 @@ export function MenuItemCard({ item, category, index, language, onAddToOrder }) 
       style={{ animationDelay: `${index * 70}ms` }}
     >
       <div className="relative aspect-[4/3] overflow-hidden bg-stone-100 dark:bg-stone-800">
-        <img
-          src={displayImage}
-          alt={item.name[language]}
-          loading="lazy"
-          decoding="async"
-          className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-        />
+        {displayImage ? (
+          <img
+            src={displayImage}
+            alt={item.name[language]}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+          />
+        ) : (
+          <div className="h-full w-full bg-white" aria-hidden="true" />
+        )}
         <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-black/55 via-black/20 to-transparent" />
         <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
           <span className="item-category-badge max-w-[68%] rounded-full px-3.5 py-1.5 text-xs font-semibold">
@@ -45,9 +49,6 @@ export function MenuItemCard({ item, category, index, language, onAddToOrder }) 
 
         {hasVariants ? (
           <div className="space-y-2">
-            <label className="text-[11px] uppercase tracking-[0.28em] text-stone-400 dark:text-stone-500">
-              {isArabic ? "اختر الحجم" : "Choose option"}
-            </label>
             <select
               value={selectedVariantId}
               onChange={(event) => setSelectedVariantId(event.target.value)}

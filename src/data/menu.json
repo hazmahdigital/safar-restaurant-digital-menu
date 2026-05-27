@@ -93,8 +93,8 @@
         {
           "id": "shawarma-1",
           "name": {
-            "ar": "شاورما دجاج",
-            "en": "Chicken Shawarma"
+            "ar": "شاورما",
+            "en": "Shawarma"
           },
           "description": {
             "ar": "",
@@ -108,7 +108,8 @@
                 "ar": "شاورما دجاج",
                 "en": "Chicken Shawarma"
               },
-              "price": 7
+              "price": 7,
+              "image": "/menu-items/shawarma-chicken.jpg"
             },
             {
               "id": "jumbo",
@@ -118,6 +119,14 @@
               },
               "price": 14,
               "image": "/menu-items/shawarma-chicken-jumbo.jpg"
+            },
+            {
+              "id": "lebanese",
+              "name": {
+                "ar": "شاورما لبناني",
+                "en": "Lebanese Shawarma"
+              },
+              "price": 6
             }
           ]
         },
@@ -132,26 +141,13 @@
             "en": ""
           },
           "price": 20,
-          "image": "/menu-items/shawarma-chicken.jpg"
+          "image": "/menu-items/arabic-chicken-shawarma.jpg"
         },
         {
           "id": "shawarma-3",
           "name": {
             "ar": "شاورما صمون عراقي",
             "en": "Iraqi Samoon Shawarma"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 6,
-          "image": "/menu-items/shawarma-iraqi-samoon.jpg"
-        },
-        {
-          "id": "shawarma-4",
-          "name": {
-            "ar": "شاورما لبناني",
-            "en": "Lebanese Shawarma"
           },
           "description": {
             "ar": "",
@@ -172,7 +168,7 @@
         "ar": "أطباق جانبية ومقبلات مناسبة للمشاركة.",
         "en": "Shareable starters and side dishes to begin the meal."
       },
-      "image": "/category-images/appetizers.png",
+      "image": "/category-images/appetizers-hummus-photo.jpg",
       "items": [
         {
           "id": "app-1-fries",
@@ -184,7 +180,7 @@
             "ar": "بطاطس مقلية مقرمشة بعدة أحجام.",
             "en": "Crispy golden fries available in multiple sizes."
           },
-          "image": "/menu-items/fries.svg",
+          "image": "/menu-items/fries-photo.png",
           "variants": [
             {
               "id": "small",
@@ -192,7 +188,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 6
+              "price": 6,
+              "image": "/menu-items/fries-photo.png"
             },
             {
               "id": "medium",
@@ -200,7 +197,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 12
+              "price": 12,
+              "image": "/menu-items/fries-photo.png"
             },
             {
               "id": "large",
@@ -208,7 +206,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 18
+              "price": 18,
+              "image": "/menu-items/fries-photo.png"
             }
           ]
         },
@@ -249,7 +248,7 @@
             "en": "A light refreshing green salad served chilled."
           },
           "price": 6,
-          "image": "/menu-items/jarir-salad.svg"
+          "image": "/menu-items/arugula-salad-photo.jpg"
         }
       ]
     },
@@ -275,7 +274,7 @@
             "ar": "عصير برتقال طازج بعدة أحجام.",
             "en": "Fresh orange juice available in multiple sizes."
           },
-          "image": "/menu-items/orange-juice.jpg",
+          "image": "/menu-items/orange-juice-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -283,7 +282,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 8
+              "price": 8,
+              "image": "/menu-items/orange-juice-photo.jpg"
             },
             {
               "id": "large",
@@ -291,7 +291,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 12
+              "price": 12,
+              "image": "/menu-items/orange-juice-photo.jpg"
             }
           ]
         },
@@ -305,7 +306,7 @@
             "ar": "عصير رمان بعدة أحجام.",
             "en": "Pomegranate juice available in multiple sizes."
           },
-          "image": "/menu-items/pomegranate-juice.svg",
+          "image": "/menu-items/pomegranate-juice-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -313,7 +314,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 6
+              "price": 6,
+              "image": "/menu-items/pomegranate-juice-photo.jpg"
             },
             {
               "id": "large",
@@ -321,7 +323,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 9
+              "price": 9,
+              "image": "/menu-items/pomegranate-juice-photo.jpg"
             }
           ]
         },
@@ -335,7 +338,7 @@
             "ar": "عصير كوكتيل منعش بعدة أحجام.",
             "en": "Refreshing fruit cocktail juice available in multiple sizes."
           },
-          "image": "/menu-items/cocktail-juice.jpg",
+          "image": "/menu-items/cocktail-juice-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -343,7 +346,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 8
+              "price": 8,
+              "image": "/menu-items/cocktail-juice-photo.jpg"
             },
             {
               "id": "large",
@@ -351,7 +355,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 12
+              "price": 12,
+              "image": "/menu-items/cocktail-juice-photo.jpg"
             }
           ]
         },
@@ -366,7 +371,7 @@
             "en": "Freshly served hot tea."
           },
           "price": 2,
-          "image": "/menu-items/tea.svg"
+          "image": "/menu-items/tea-photo.jpg"
         },
         {
           "id": "drink-2-soft-drinks",
@@ -378,8 +383,27 @@
             "ar": "مشروبات غازية باردة.",
             "en": "Chilled soft drinks."
           },
-          "price": 3,
-          "image": "/menu-items/soft-drink.svg"
+          "image": "/menu-items/kinza-cola-photo.jpg",
+          "variants": [
+            {
+              "id": "kinza-cola",
+              "name": {
+                "ar": "كينزا كولا",
+                "en": "Kinza Cola"
+              },
+              "price": 3,
+              "image": "/menu-items/kinza-cola-photo.jpg"
+            },
+            {
+              "id": "kinza-citrus",
+              "name": {
+                "ar": "كينزا حمضيات",
+                "en": "Kinza Citrus"
+              },
+              "price": 3,
+              "image": "/menu-items/kinza-citrus-photo.jpg"
+            }
+          ]
         },
         {
           "id": "drink-3-water",
@@ -392,7 +416,7 @@
             "en": "Chilled drinking water."
           },
           "price": 1,
-          "image": "/menu-items/water.svg"
+          "image": "/menu-items/water-photo.png"
         }
       ]
     },
@@ -418,6 +442,19 @@
       ],
       "image": "/category-images/pastries.jpg",
       "items": [
+        {
+          "id": "pastry-falafel-mix",
+          "name": {
+            "ar": "مشكل فلافل",
+            "en": "Mixed Falafel"
+          },
+          "description": {
+            "ar": "",
+            "en": ""
+          },
+          "price": 10,
+          "image": "/menu-items/mixed-falafel-pastry-photo.jpg"
+        },
         {
           "id": "pastry-1",
           "name": {
@@ -468,124 +505,90 @@
             "en": ""
           },
           "price": 7,
-          "image": "/menu-items/cheese-pastry.jpg"
-        },
-        {
-          "id": "pastry-5",
-          "name": {
-            "ar": "جبن أبيض",
-            "en": "White Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 7,
-          "image": "/menu-items/cheese-pastry.jpg"
-        },
-        {
-          "id": "pastry-6",
-          "name": {
-            "ar": "جبن شامي",
-            "en": "Shami Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 8,
-          "image": "/menu-items/cheese-shami.jpg"
-        },
-        {
-          "id": "pastry-7",
-          "name": {
-            "ar": "جبن موزريلا",
-            "en": "Mozzarella Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 7,
-          "image": "/menu-items/cheese-pastry.jpg"
-        },
-        {
-          "id": "pastry-8",
-          "name": {
-            "ar": "جبن سائل",
-            "en": "Creamy Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 7,
-          "image": "/menu-items/cheese-pastry.jpg"
-        },
-        {
-          "id": "pastry-9",
-          "name": {
-            "ar": "جبن قشقوان",
-            "en": "Kashkaval Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 9,
-          "image": "/menu-items/cheese-pastry.jpg"
-        },
-        {
-          "id": "pastry-10",
-          "name": {
-            "ar": "جبن عكاوي",
-            "en": "Akkawi Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 8,
-          "image": "/menu-items/cheese-pastry.jpg"
-        },
-        {
-          "id": "pastry-11",
-          "name": {
-            "ar": "جبن سائل محمرة",
-            "en": "Creamy Cheese with Muhammara"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 8,
-          "image": "/menu-items/muhammara-cheese.jpg"
-        },
-        {
-          "id": "pastry-12",
-          "name": {
-            "ar": "جبن سائل خضار",
-            "en": "Creamy Cheese with Vegetables"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 8,
-          "image": "/menu-items/cheese-pastry.jpg"
-        },
-        {
-          "id": "pastry-13",
-          "name": {
-            "ar": "جبن مالح خضار",
-            "en": "Salty Cheese with Vegetables"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 9,
-          "image": "/menu-items/cheese-pastry.jpg"
+          "image": "/menu-items/cheese-pastry.jpg",
+          "variants": [
+            {
+              "id": "cheese",
+              "name": {
+                "ar": "جبن",
+                "en": "Cheese"
+              },
+              "price": 7,
+              "image": "/menu-items/cheese-pastry.jpg"
+            },
+            {
+              "id": "white-cheese",
+              "name": {
+                "ar": "جبن أبيض",
+                "en": "White Cheese"
+              },
+              "price": 7,
+              "image": "/menu-items/cheese-pastry.jpg"
+            },
+            {
+              "id": "shami-cheese",
+              "name": {
+                "ar": "جبن شامي",
+                "en": "Shami Cheese"
+              },
+              "price": 8,
+              "image": "/menu-items/cheese-shami.jpg"
+            },
+            {
+              "id": "mozzarella-cheese",
+              "name": {
+                "ar": "جبن موزاريلا",
+                "en": "Mozzarella Cheese"
+              },
+              "price": 7,
+              "image": "/menu-items/cheese-pastry.jpg"
+            },
+            {
+              "id": "liquid-cheese",
+              "name": {
+                "ar": "جبن سائل",
+                "en": "Liquid Cheese"
+              },
+              "price": 7,
+              "image": "/menu-items/cheese-pastry.jpg"
+            },
+            {
+              "id": "kashqawan-cheese",
+              "name": {
+                "ar": "جبن قشقوان",
+                "en": "Kashqawan Cheese"
+              },
+              "price": 9,
+              "image": "/menu-items/cheese-pastry.jpg"
+            },
+            {
+              "id": "akkawi-cheese",
+              "name": {
+                "ar": "جبن عكاوي",
+                "en": "Akkawi Cheese"
+              },
+              "price": 8,
+              "image": "/menu-items/cheese-pastry.jpg"
+            },
+            {
+              "id": "liquid-cheese-vegetables",
+              "name": {
+                "ar": "جبن سائل خضار",
+                "en": "Liquid Cheese with Vegetables"
+              },
+              "price": 8,
+              "image": "/menu-items/cheese-pastry.jpg"
+            },
+            {
+              "id": "salty-cheese-vegetables",
+              "name": {
+                "ar": "جبن مالح خضار",
+                "en": "Salty Cheese with Vegetables"
+              },
+              "price": 9,
+              "image": "/menu-items/cheese-pastry.jpg"
+            }
+          ]
         },
         {
           "id": "pastry-14",
@@ -624,7 +627,7 @@
             "en": ""
           },
           "price": 7,
-          "image": "/menu-items/labneh-falafel.jpg"
+          "image": "/menu-items/falafel-labneh-photo.jpg"
         },
         {
           "id": "pastry-17",
@@ -663,7 +666,27 @@
             "en": ""
           },
           "price": 7,
-          "image": "/menu-items/spinach-pastry.jpg"
+          "image": "/menu-items/spinach-pastry.jpg",
+          "variants": [
+            {
+              "id": "spinach",
+              "name": {
+                "ar": "سبانخ",
+                "en": "Spinach"
+              },
+              "price": 7,
+              "image": "/menu-items/spinach-pastry.jpg"
+            },
+            {
+              "id": "spinach-cheese-egg",
+              "name": {
+                "ar": "سبانخ جبن بالبيض",
+                "en": "Spinach Cheese with Egg"
+              },
+              "price": 9,
+              "image": "/menu-items/spinach-cheese.jpg"
+            }
+          ]
         },
         {
           "id": "pastry-20",
@@ -689,20 +712,7 @@
             "en": ""
           },
           "price": 11,
-          "image": "/menu-items/mixed-spinach.jpg"
-        },
-        {
-          "id": "pastry-22",
-          "name": {
-            "ar": "سبانخ جبن بالبيض",
-            "en": "Spinach Cheese with Egg"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 9,
-          "image": "/menu-items/spinach-cheese.jpg"
+          "image": "/menu-items/mixed-spinach-photo.jpg"
         },
         {
           "id": "pastry-23",
@@ -715,20 +725,27 @@
             "en": ""
           },
           "price": 5,
-          "image": "/menu-items/cream-honey.jpg"
-        },
-        {
-          "id": "pastry-24",
-          "name": {
-            "ar": "قشطة بالعسل",
-            "en": "Cream with Honey"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 6,
-          "image": "/menu-items/cream-honey.jpg"
+          "image": "/menu-items/cream-honey.jpg",
+          "variants": [
+            {
+              "id": "cream",
+              "name": {
+                "ar": "قشطة",
+                "en": "Cream"
+              },
+              "price": 5,
+              "image": "/menu-items/cream-honey.jpg"
+            },
+            {
+              "id": "cream-honey",
+              "name": {
+                "ar": "قشطة بالعسل",
+                "en": "Cream with Honey"
+              },
+              "price": 6,
+              "image": "/menu-items/cream-honey.jpg"
+            }
+          ]
         },
         {
           "id": "pastry-25",
@@ -754,20 +771,27 @@
             "en": ""
           },
           "price": 7,
-          "image": "/menu-items/meat-in-dough.jpg"
-        },
-        {
-          "id": "pastry-27",
-          "name": {
-            "ar": "لحم بالجبن",
-            "en": "Meat with Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 9,
-          "image": "/menu-items/meat-in-dough.jpg"
+          "image": "/menu-items/meat-in-dough.jpg",
+          "variants": [
+            {
+              "id": "meat-in-dough",
+              "name": {
+                "ar": "لحم بالعجين",
+                "en": "Meat in Dough"
+              },
+              "price": 7,
+              "image": "/menu-items/meat-in-dough.jpg"
+            },
+            {
+              "id": "meat-with-cheese",
+              "name": {
+                "ar": "لحم بالجبن",
+                "en": "Meat with Cheese"
+              },
+              "price": 9,
+              "image": "/menu-items/meat-with-cheese.jpg"
+            }
+          ]
         },
         {
           "id": "pastry-28",
@@ -793,7 +817,7 @@
             "en": ""
           },
           "price": 11,
-          "image": "/menu-items/meat-in-dough.jpg"
+          "image": "/menu-items/turkish-meat-pastry-photo.jpg"
         },
         {
           "id": "pastry-30",
@@ -819,20 +843,27 @@
             "en": ""
           },
           "price": 7,
-          "image": "/menu-items/sausage.jpg"
-        },
-        {
-          "id": "pastry-32",
-          "name": {
-            "ar": "نقانق جبن",
-            "en": "Sausage with Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 9,
-          "image": "/menu-items/sausage.jpg"
+          "image": "/menu-items/sausage.jpg",
+          "variants": [
+            {
+              "id": "sausage",
+              "name": {
+                "ar": "نقانق",
+                "en": "Sausage"
+              },
+              "price": 7,
+              "image": "/menu-items/sausage.jpg"
+            },
+            {
+              "id": "sausage-cheese",
+              "name": {
+                "ar": "نقانق جبن",
+                "en": "Sausage with Cheese"
+              },
+              "price": 9,
+              "image": "/menu-items/sausage.jpg"
+            }
+          ]
         },
         {
           "id": "pastry-33",
@@ -845,20 +876,36 @@
             "en": ""
           },
           "price": 7,
-          "image": "/menu-items/muhammara-shamiya.jpg"
-        },
-        {
-          "id": "pastry-34",
-          "name": {
-            "ar": "محمرة جبن",
-            "en": "Muhammara with Cheese"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 8,
-          "image": "/menu-items/muhammara-cheese.jpg"
+          "image": "/menu-items/muhammara-shamiya.jpg",
+          "variants": [
+            {
+              "id": "muhammara-shamiya",
+              "name": {
+                "ar": "محمرة شامية",
+                "en": "Shami Muhammara"
+              },
+              "price": 7,
+              "image": "/menu-items/muhammara-shamiya.jpg"
+            },
+            {
+              "id": "muhammara-cheese",
+              "name": {
+                "ar": "محمرة جبن",
+                "en": "Muhammara with Cheese"
+              },
+              "price": 8,
+              "image": "/menu-items/muhammara-cheese.jpg"
+            },
+            {
+              "id": "liquid-cheese-muhammara",
+              "name": {
+                "ar": "جبن سائل محمرة",
+                "en": "Liquid Cheese Muhammara"
+              },
+              "price": 8,
+              "image": "/menu-items/muhammara-cheese.jpg"
+            }
+          ]
         },
         {
           "id": "pastry-35",
@@ -910,7 +957,7 @@
             "ar": "صينية مناسبة للعائلات والمناسبات مع عدة مقاسات.",
             "en": "A platter for families and gatherings with multiple size options."
           },
-          "image": "/category-images/mixed-occasions-family.jpg",
+          "image": "/menu-items/mixed-occasions-photo.jpg",
           "variants": [
             {
               "id": "family-small-30",
@@ -922,7 +969,8 @@
               "details": {
                 "ar": "30 حبة",
                 "en": "30 pieces"
-              }
+              },
+              "image": "/menu-items/mixed-occasions-photo.jpg"
             },
             {
               "id": "family-small-50",
@@ -934,7 +982,8 @@
               "details": {
                 "ar": "50 حبة",
                 "en": "50 pieces"
-              }
+              },
+              "image": "/menu-items/mixed-occasions-photo.jpg"
             },
             {
               "id": "family-small-70",
@@ -946,7 +995,8 @@
               "details": {
                 "ar": "70 حبة",
                 "en": "70 pieces"
-              }
+              },
+              "image": "/menu-items/mixed-occasions-photo.jpg"
             }
           ]
         }
@@ -975,7 +1025,7 @@
             "en": "Mixed spinach pastries with 5 pieces."
           },
           "price": 20,
-          "image": "/menu-items/mixed-spinach.jpg"
+          "image": "/menu-items/mixed-spinach-pastries-photo.jpg"
         },
         {
           "id": "mix-pastries-2",
@@ -987,7 +1037,7 @@
             "ar": "صنف واحد بعدة مقاسات، وعدد الحبات يتغير حسب المقاس.",
             "en": "One mixed pastry item with multiple sizes and changing piece counts."
           },
-          "image": "/category-images/mixed-pastries.jpg",
+          "image": "/menu-items/mixed-pastries-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -999,7 +1049,8 @@
               "details": {
                 "ar": "5 حبات",
                 "en": "5 pieces"
-              }
+              },
+              "image": "/menu-items/mixed-pastries-photo.jpg"
             },
             {
               "id": "medium",
@@ -1011,7 +1062,8 @@
               "details": {
                 "ar": "11 حبة",
                 "en": "11 pieces"
-              }
+              },
+              "image": "/menu-items/mixed-pastries-photo.jpg"
             },
             {
               "id": "jumbo",
@@ -1023,7 +1075,8 @@
               "details": {
                 "ar": "20 حبة",
                 "en": "20 pieces"
-              }
+              },
+              "image": "/menu-items/mixed-pastries-photo.jpg"
             },
             {
               "id": "family-large",
@@ -1035,7 +1088,8 @@
               "details": {
                 "ar": "30 حبة",
                 "en": "30 pieces"
-              }
+              },
+              "image": "/menu-items/mixed-pastries-photo.jpg"
             }
           ]
         }
@@ -1051,7 +1105,7 @@
         "ar": "بيتزا مخبوزة طازجة بخلطات كلاسيكية ومحبوبة.",
         "en": "Fresh oven-baked pizzas with classic crowd-pleasing toppings."
       },
-      "image": "/category-images/pizza.jpg",
+      "image": "/menu-items/pizza-photo.jpg",
       "items": [
         {
           "id": "pizza-1",
@@ -1063,7 +1117,7 @@
             "ar": "بيتزا خضار بأحجام مختلفة.",
             "en": "Vegetable pizza available in multiple sizes."
           },
-          "image": "/category-images/pizza.jpg",
+          "image": "/menu-items/pizza-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -1071,7 +1125,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 18
+              "price": 18,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "medium",
@@ -1079,7 +1134,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 23
+              "price": 23,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "large",
@@ -1087,7 +1143,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 39
+              "price": 39,
+              "image": "/menu-items/pizza-photo.jpg"
             }
           ]
         },
@@ -1101,7 +1158,7 @@
             "ar": "بيتزا لحم بأحجام مختلفة.",
             "en": "Meat pizza available in multiple sizes."
           },
-          "image": "/category-images/pizza.jpg",
+          "image": "/menu-items/pizza-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -1109,7 +1166,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 18
+              "price": 18,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "medium",
@@ -1117,7 +1175,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 23
+              "price": 23,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "large",
@@ -1125,7 +1184,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 39
+              "price": 39,
+              "image": "/menu-items/pizza-photo.jpg"
             }
           ]
         },
@@ -1139,7 +1199,7 @@
             "ar": "بيتزا دجاج بأحجام مختلفة.",
             "en": "Chicken pizza available in multiple sizes."
           },
-          "image": "/category-images/pizza.jpg",
+          "image": "/menu-items/pizza-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -1147,7 +1207,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 18
+              "price": 18,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "medium",
@@ -1155,7 +1216,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 23
+              "price": 23,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "large",
@@ -1163,7 +1225,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 39
+              "price": 39,
+              "image": "/menu-items/pizza-photo.jpg"
             }
           ]
         },
@@ -1177,7 +1240,7 @@
             "ar": "بيتزا مارجريتا بأحجام مختلفة.",
             "en": "Margherita pizza available in multiple sizes."
           },
-          "image": "/category-images/pizza.jpg",
+          "image": "/menu-items/pizza-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -1185,7 +1248,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 14
+              "price": 14,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "medium",
@@ -1193,7 +1257,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 20
+              "price": 20,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "large",
@@ -1201,7 +1266,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 38
+              "price": 38,
+              "image": "/menu-items/pizza-photo.jpg"
             }
           ]
         },
@@ -1215,7 +1281,7 @@
             "ar": "بيتزا نقانق بأحجام مختلفة.",
             "en": "Sausage pizza available in multiple sizes."
           },
-          "image": "/category-images/pizza.jpg",
+          "image": "/menu-items/pizza-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -1223,7 +1289,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 18
+              "price": 18,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "medium",
@@ -1231,7 +1298,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 25
+              "price": 25,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "large",
@@ -1239,7 +1307,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 42
+              "price": 42,
+              "image": "/menu-items/pizza-photo.jpg"
             }
           ]
         },
@@ -1253,7 +1322,7 @@
             "ar": "بيتزا شاورما دجاج بأحجام مختلفة.",
             "en": "Chicken shawarma pizza available in multiple sizes."
           },
-          "image": "/category-images/pizza.jpg",
+          "image": "/menu-items/pizza-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -1261,7 +1330,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 23
+              "price": 23,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "medium",
@@ -1269,7 +1339,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 30
+              "price": 30,
+              "image": "/menu-items/pizza-photo.jpg"
             },
             {
               "id": "large",
@@ -1277,7 +1348,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 49
+              "price": 49,
+              "image": "/menu-items/pizza-photo.jpg"
             }
           ]
         }
@@ -1293,7 +1365,7 @@
         "ar": "مطبق مقرمش بحشوات عربية تقليدية.",
         "en": "Crispy muttabak stuffed with traditional savory fillings."
       },
-      "image": "/category-images/muttabak.jpg",
+      "image": "/menu-items/muttabak-photo.jpg",
       "items": [
         {
           "id": "muttabak-1",
@@ -1305,7 +1377,7 @@
             "ar": "صنف واحد بعدة أنواع مختلفة من الحشوات.",
             "en": "One muttabak item with multiple filling options."
           },
-          "image": "/category-images/muttabak.jpg",
+          "image": "/menu-items/muttabak-photo.jpg",
           "variants": [
             {
               "id": "vegetables",
@@ -1313,7 +1385,8 @@
                 "ar": "مطبق خضار",
                 "en": "Vegetable Muttabak"
               },
-              "price": 7
+              "price": 7,
+              "image": "/menu-items/muttabak-photo.jpg"
             },
             {
               "id": "spinach",
@@ -1321,7 +1394,8 @@
                 "ar": "مطبق سبانخ",
                 "en": "Spinach Muttabak"
               },
-              "price": 8
+              "price": 8,
+              "image": "/menu-items/muttabak-photo.jpg"
             },
             {
               "id": "falafel",
@@ -1329,7 +1403,8 @@
                 "ar": "مطبق فلافل",
                 "en": "Falafel Muttabak"
               },
-              "price": 7
+              "price": 7,
+              "image": "/menu-items/muttabak-photo.jpg"
             },
             {
               "id": "cheese",
@@ -1337,7 +1412,8 @@
                 "ar": "مطبق جبن",
                 "en": "Cheese Muttabak"
               },
-              "price": 8
+              "price": 8,
+              "image": "/menu-items/muttabak-photo.jpg"
             },
             {
               "id": "labneh",
@@ -1345,7 +1421,8 @@
                 "ar": "مطبق لبنة",
                 "en": "Labneh Muttabak"
               },
-              "price": 8
+              "price": 8,
+              "image": "/menu-items/muttabak-photo.jpg"
             },
             {
               "id": "cream",
@@ -1353,7 +1430,8 @@
                 "ar": "مطبق قشطة",
                 "en": "Cream Muttabak"
               },
-              "price": 7
+              "price": 7,
+              "image": "/menu-items/muttabak-photo.jpg"
             },
             {
               "id": "shawarma",
@@ -1361,7 +1439,8 @@
                 "ar": "مطبق شاورما",
                 "en": "Shawarma Muttabak"
               },
-              "price": 14
+              "price": 14,
+              "image": "/menu-items/muttabak-photo.jpg"
             },
             {
               "id": "meat",
@@ -1369,7 +1448,8 @@
                 "ar": "مطبق لحم",
                 "en": "Meat Muttabak"
               },
-              "price": 8
+              "price": 8,
+              "image": "/menu-items/muttabak-photo.jpg"
             }
           ]
         }
@@ -1385,7 +1465,7 @@
         "ar": "حلى عربي فاخر للفستق والعسل.",
         "en": "A premium Arabic dessert pastry with pistachio and syrup."
       },
-      "image": "/category-images/bird-nest.jpg",
+      "image": "/menu-items/bird-nest-photo.jpg",
       "items": [
         {
           "id": "bird-1",
@@ -1397,7 +1477,7 @@
             "ar": "صنف واحد بمقاس صغير.",
             "en": "A single item available in a small size."
           },
-          "image": "/category-images/bird-nest.jpg",
+          "image": "/menu-items/bird-nest-photo.jpg",
           "variants": [
             {
               "id": "small",
@@ -1405,7 +1485,8 @@
                 "ar": "صغير",
                 "en": "Small"
               },
-              "price": 19
+              "price": 19,
+              "image": "/menu-items/bird-nest-photo.jpg"
             },
             {
               "id": "medium",
@@ -1413,7 +1494,8 @@
                 "ar": "وسط",
                 "en": "Medium"
               },
-              "price": 22
+              "price": 22,
+              "image": "/menu-items/bird-nest-photo.jpg"
             },
             {
               "id": "large",
@@ -1421,7 +1503,8 @@
                 "ar": "كبير",
                 "en": "Large"
               },
-              "price": 30
+              "price": 30,
+              "image": "/menu-items/bird-nest-photo.jpg"
             }
           ]
         }
@@ -1449,7 +1532,7 @@
             "ar": "نصف دجاجة مشوية على الفحم.",
             "en": "Half charcoal grilled chicken."
           },
-          "image": "/menu-items/charcoal-chicken.jpg",
+          "image": "/menu-items/half-charcoal-chicken-photo.jpg",
           "price": 20
         },
         {
@@ -1462,7 +1545,7 @@
             "ar": "عرائس بخيار دجاج أو لحم.",
             "en": "Arayes available with chicken or meat."
           },
-          "image": "/menu-items/arayes.jpg",
+          "image": "/menu-items/arayes-photo.jpg",
           "variants": [
             {
               "id": "chicken",
@@ -1470,7 +1553,8 @@
                 "ar": "عرائس دجاج",
                 "en": "Chicken Arayes"
               },
-              "price": 22
+              "price": 22,
+              "image": "/menu-items/arayes-photo.jpg"
             },
             {
               "id": "meat",
@@ -1478,7 +1562,8 @@
                 "ar": "عرائس لحم",
                 "en": "Meat Arayes"
               },
-              "price": 25
+              "price": 25,
+              "image": "/menu-items/arayes-photo.jpg"
             }
           ]
         },
@@ -1605,7 +1690,7 @@
             "en": "Oven-baked beef kofta."
           },
           "price": 25,
-          "image": "/menu-items/kofta-beef.jpg"
+          "image": "/menu-items/oven-beef-kofta-photo.png"
         },
         {
           "id": "grill-10",
@@ -1617,7 +1702,7 @@
             "ar": "كفتة بالطحينية بخيار لحم أو دجاج.",
             "en": "Kofta with tahini available as beef or chicken."
           },
-          "image": "/menu-items/kofta-beef.jpg",
+          "image": "/menu-items/kofta-tahini-photo.jpg",
           "variants": [
             {
               "id": "beef",
@@ -1625,7 +1710,8 @@
                 "ar": "كفتة لحم بالطحينية",
                 "en": "Beef Kofta with Tahini"
               },
-              "price": 28
+              "price": 28,
+              "image": "/menu-items/kofta-tahini-photo.jpg"
             },
             {
               "id": "chicken",
@@ -1633,22 +1719,10 @@
                 "ar": "كفتة دجاج بالطحينية",
                 "en": "Chicken Kofta with Tahini"
               },
-              "price": 26
+              "price": 26,
+              "image": "/menu-items/kofta-tahini-photo.jpg"
             }
           ]
-        },
-        {
-          "id": "grill-mixed-grills",
-          "name": {
-            "ar": "???? ??????",
-            "en": "Mixed Grills"
-          },
-          "description": {
-            "ar": "",
-            "en": ""
-          },
-          "price": 25,
-          "image": "/menu-items/mixed-grills.jpg"
         }
       ]
     },
@@ -1674,7 +1748,7 @@
             "ar": "سندويتش كباب لحم بخيار عادي أو جامبو.",
             "en": "Beef kebab sandwich with regular or jumbo options."
           },
-          "image": "/menu-items/sandwich-beef-kebab.jpg",
+          "image": "/menu-items/sandwich-beef-kebab-photo.jpg",
           "variants": [
             {
               "id": "regular",
@@ -1682,7 +1756,8 @@
                 "ar": "كباب لحم",
                 "en": "Beef Kebab"
               },
-              "price": 11
+              "price": 11,
+              "image": "/menu-items/sandwich-beef-kebab-photo.jpg"
             },
             {
               "id": "jumbo",
@@ -1690,7 +1765,8 @@
                 "ar": "كباب لحم جامبو",
                 "en": "Jumbo Beef Kebab"
               },
-              "price": 18
+              "price": 18,
+              "image": "/menu-items/sandwich-beef-kebab-photo.jpg"
             }
           ]
         },
@@ -1704,7 +1780,7 @@
             "ar": "سندويتش كباب دجاج بخيار عادي أو جامبو.",
             "en": "Chicken kebab sandwich with regular or jumbo options."
           },
-          "image": "/menu-items/sandwich-chicken-kebab.jpg",
+          "image": "/menu-items/sandwich-chicken-kebab-photo.jpg",
           "variants": [
             {
               "id": "regular",
@@ -1712,7 +1788,8 @@
                 "ar": "كباب دجاج",
                 "en": "Chicken Kebab"
               },
-              "price": 9
+              "price": 9,
+              "image": "/menu-items/sandwich-chicken-kebab-photo.jpg"
             },
             {
               "id": "jumbo",
@@ -1720,7 +1797,8 @@
                 "ar": "كباب دجاج جامبو",
                 "en": "Jumbo Chicken Kebab"
               },
-              "price": 16
+              "price": 16,
+              "image": "/menu-items/sandwich-chicken-kebab-photo.jpg"
             }
           ]
         },
@@ -1734,7 +1812,7 @@
             "ar": "سندويتش شيش طاووق بخيار عادي أو جامبو.",
             "en": "Shish tawook sandwich with regular or jumbo options."
           },
-          "image": "/menu-items/sandwich-shish-tawook.jpg",
+          "image": "/menu-items/sandwich-shish-tawook-photo.jpg",
           "variants": [
             {
               "id": "regular",
@@ -1742,7 +1820,8 @@
                 "ar": "شيش طاووق",
                 "en": "Shish Tawook"
               },
-              "price": 11
+              "price": 11,
+              "image": "/menu-items/sandwich-shish-tawook-photo.jpg"
             },
             {
               "id": "jumbo",
@@ -1750,7 +1829,8 @@
                 "ar": "شيش طاووق جامبو",
                 "en": "Jumbo Shish Tawook"
               },
-              "price": 18
+              "price": 18,
+              "image": "/menu-items/sandwich-shish-tawook-photo.jpg"
             }
           ]
         }
@@ -1766,65 +1846,55 @@
         "ar": "برجر بطابع شبابي مع لحم ودجاج وصوصات مميزة.",
         "en": "Casual burger favorites with beef, chicken, and signature sauces."
       },
-      "image": "/category-images/burgers.jpg",
+      "image": "/menu-items/burger-photo-new.jpg",
       "items": [
         {
           "id": "burger-1",
           "name": {
-            "ar": "برجر لحم",
-            "en": "Beef Burger"
+            "ar": "برجر",
+            "en": "Burger"
           },
           "description": {
-            "ar": "برجر لحم بخيار عادي أو جبن.",
-            "en": "Beef burger available plain or with cheese."
+            "ar": "",
+            "en": ""
           },
-          "image": "/menu-items/pastry-burger-beef.jpg",
+          "image": "/menu-items/burger-photo-new.jpg",
           "variants": [
             {
-              "id": "regular",
+              "id": "beef",
               "name": {
                 "ar": "برجر لحم",
                 "en": "Beef Burger"
               },
-              "price": 12
+              "price": 12,
+              "image": "/menu-items/burger-photo-new.jpg"
             },
             {
-              "id": "cheese",
+              "id": "beef-cheese",
               "name": {
                 "ar": "برجر لحم جبن",
                 "en": "Cheese Beef Burger"
               },
-              "price": 14
-            }
-          ]
-        },
-        {
-          "id": "burger-2",
-          "name": {
-            "ar": "برجر دجاج",
-            "en": "Chicken Burger"
-          },
-          "description": {
-            "ar": "برجر دجاج بخيار عادي أو جبن.",
-            "en": "Chicken burger available plain or with cheese."
-          },
-          "image": "/menu-items/pastry-burger-chicken.jpg",
-          "variants": [
+              "price": 14,
+              "image": "/menu-items/burger-photo-new.jpg"
+            },
             {
-              "id": "regular",
+              "id": "chicken",
               "name": {
                 "ar": "برجر دجاج",
                 "en": "Chicken Burger"
               },
-              "price": 11
+              "price": 11,
+              "image": "/menu-items/burger-photo-new.jpg"
             },
             {
-              "id": "cheese",
+              "id": "chicken-cheese",
               "name": {
                 "ar": "برجر دجاج جبن",
                 "en": "Cheese Chicken Burger"
               },
-              "price": 13
+              "price": 13,
+              "image": "/menu-items/burger-photo-new.jpg"
             }
           ]
         }
@@ -1853,20 +1923,35 @@
             "en": "Mixed spinach, egg with cheese, Syrian cheese, vegetable cheese, and Lebanese zaatar."
           },
           "price": 25,
-          "image": "/menu-items/box-circles.jpg"
-        },
-        {
-          "id": "box-2",
-          "name": {
-            "ar": "بوكس دوائر مشكلة",
-            "en": "Mixed Circle Box"
-          },
-          "description": {
-            "ar": "لحم سفر + دجاج سفر بالجبن + برجر دجاج جبن + سبانخ مشكل + جبن شامي + زعتر لبناني.",
-            "en": "Safar meat, Safar chicken with cheese, chicken cheese burger, mixed spinach, Syrian cheese, and Lebanese zaatar."
-          },
-          "price": 42,
-          "image": "/menu-items/box-circles.jpg"
+          "image": "/menu-items/box-circles.jpg",
+          "variants": [
+            {
+              "id": "circle-box",
+              "name": {
+                "ar": "بوكس دوائر",
+                "en": "Circle Box"
+              },
+              "price": 25,
+              "image": "/menu-items/box-circles.jpg",
+              "details": {
+                "ar": "سبانخ مشكل + بيض بالجبن + جبن شامي + جبن بالخضار + زعتر لبناني",
+                "en": "Mixed spinach + egg with cheese + shami cheese + vegetable cheese + Lebanese zaatar"
+              }
+            },
+            {
+              "id": "mixed-circle-box",
+              "name": {
+                "ar": "بوكس دوائر مشكلة",
+                "en": "Mixed Circle Box"
+              },
+              "price": 42,
+              "image": "/menu-items/box-circles.jpg",
+              "details": {
+                "ar": "لحم سفر + دجاج سفر بالجبن + برجر دجاج جبن + سبانخ مشكل + جبن شامي + زعتر لبناني",
+                "en": "Safar meat + Safar chicken with cheese + chicken cheese burger + mixed spinach + shami cheese + Lebanese zaatar"
+              }
+            }
+          ]
         },
         {
           "id": "box-3",
@@ -1884,28 +1969,34 @@
         {
           "id": "box-4",
           "name": {
-            "ar": "بوكس خبز عراقي شاورما",
-            "en": "Iraqi Bread Shawarma Box"
+            "ar": "بوكس شاورما",
+            "en": "Shawarma Box"
           },
           "description": {
-            "ar": "بوكس خبز عراقي محشو بالشاورما.",
-            "en": "An Iraqi bread box filled with shawarma."
+            "ar": "",
+            "en": ""
           },
           "price": 22,
-          "image": "/menu-items/box-iraqi-bread-shawarma.jpg"
-        },
-        {
-          "id": "box-5",
-          "name": {
-            "ar": "بوكس شاورما عربي كبير",
-            "en": "Large Arabic Shawarma Box"
-          },
-          "description": {
-            "ar": "بوكس شاورما عربي كبير مناسب للمشاركة.",
-            "en": "A large Arabic shawarma box prepared for sharing."
-          },
-          "price": 100,
-          "image": "/menu-items/box-arabic-shawarma.jpg"
+          "image": "/menu-items/box-iraqi-bread-shawarma.jpg",
+          "variants": [
+            {
+              "id": "iraqi-bread-shawarma-box",
+              "name": {
+                "ar": "بوكس خبز عراقي شاورما",
+                "en": "Iraqi Bread Shawarma Box"
+              },
+              "price": 22,
+              "image": "/menu-items/box-iraqi-bread-shawarma.jpg"
+            },
+            {
+              "id": "large-arabic-shawarma-box",
+              "name": {
+                "ar": "بوكس شاورما عربي كبير",
+                "en": "Large Arabic Shawarma Box"
+              },
+              "price": 100
+            }
+          ]
         }
       ]
     }

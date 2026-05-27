@@ -253,11 +253,24 @@ html[dir="rtl"] .scroll-top-button {
 }
 
 .category-nav-grid {
-  scrollbar-width: none;
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(243, 195, 22, 0.85) rgba(214, 194, 167, 0.3);
+  -webkit-overflow-scrolling: touch;
 }
 
 .category-nav-grid::-webkit-scrollbar {
-  display: none;
+  height: 8px;
+}
+
+.category-nav-grid::-webkit-scrollbar-track {
+  border-radius: 999px;
+  background: rgba(214, 194, 167, 0.3);
+}
+
+.category-nav-grid::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(243, 195, 22, 0.85);
 }
 
 .category-drawer-panel {

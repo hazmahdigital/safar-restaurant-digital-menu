@@ -7,7 +7,7 @@ export function CategoryNav({ categories, language, activeCategory, onJump, mode
         className={`animate-nav-in ${
           isDrawer
             ? "category-nav-stack flex flex-col gap-3"
-            : "category-nav-grid grid grid-flow-col auto-cols-[minmax(172px,1fr)] gap-3 overflow-x-auto pb-2 md:grid-flow-row md:grid-cols-4 xl:grid-cols-5"
+            : "category-nav-grid flex gap-3 overflow-x-auto pb-3"
         }`}
       >
         {categories.map((category, index) => {
@@ -21,7 +21,7 @@ export function CategoryNav({ categories, language, activeCategory, onJump, mode
               className={`category-card ${
                 isDrawer
                   ? "min-h-[88px] rounded-[1.35rem] px-3 py-3 text-start"
-                  : "min-h-[158px] rounded-[1.8rem] px-4 py-4 text-sm"
+                  : "min-h-[158px] w-[172px] shrink-0 rounded-[1.8rem] px-4 py-4 text-sm md:w-[190px]"
               } font-medium transition duration-200 ${
                 isActive
                   ? "category-card-active shadow-lg"

@@ -262,10 +262,10 @@ export default function App() {
         ...current,
         {
           id: item.id,
-          name: item.name,
-          image: item.image || item.categoryImage,
+          name: item.selectedVariant ? item.selectedVariant.name : item.name,
+          image: item.selectedVariant?.image || item.image || item.categoryImage,
           price: item.selectedVariant ? item.selectedVariant.price : item.price,
-          selectedVariant: item.selectedVariant || null,
+          selectedVariant: null,
           quantity: 1,
         },
       ];
@@ -278,9 +278,7 @@ export default function App() {
         language === "ar"
           ? "تمت إضافة المنتج إلى الطلب بنجاح"
           : "Item added to order successfully",
-      message: item.selectedVariant
-        ? `${item.name[language]} - ${item.selectedVariant.name[language]}`
-        : item.name[language],
+      message: item.selectedVariant ? item.selectedVariant.name[language] : item.name[language],
     });
   }
 
